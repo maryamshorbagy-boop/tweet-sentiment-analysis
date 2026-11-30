@@ -1,0 +1,11 @@
+# Versions used in the final run (Google Colab, Python 3.13)
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+scipy
+matplotlib
+joblib
+kagglehub
+# Only for the transformer (notebook section 11)
+torch
+transformers

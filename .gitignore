@@ -1,0 +1,14 @@
+# Data (downloaded automatically by the notebook)
+data/
+*.csv
+*.zip
+
+# Trained models (large; recreate by running the notebook)
+*.joblib
+twitter-roberta-sentiment140/
+distilbert-sentiment140/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
